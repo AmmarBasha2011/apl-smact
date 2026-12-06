@@ -1,0 +1,63 @@
+{
+ "dropped_for_unresolvable_path": [
+  {
+   "name": "سماكت_ديستورتير_بويلد_سوب_لاتيك",
+   "path": "smact.distorter.build_sub_lattice"
+  },
+  {
+   "name": "سماكت_ديستورتير_جلب_سج",
+   "path": "smact.distorter.get_sg"
+  },
+  {
+   "name": "سماكت_ديستورتير_جلب_ينيكويفالينت_سيتيس",
+   "path": "smact.distorter.get_inequivalent_sites"
+  },
+  {
+   "name": "سماكت_ديستورتير_ماك_سوبستيتوتيون",
+   "path": "smact.distorter.make_substitution"
+  },
+  {
+   "name": "سماكت_ديستورتير_TYPE_تشيكينج",
+   "path": "smact.distorter.TYPE_CHECKING"
+  }
+ ],
+ "words_after": 188,
+ "funcs": 163,
+ "consts": 25,
+ "import_modules": [
+  "smact",
+  "smact.benchmarking.pymatgen_benchmark",
+  "smact.benchmarking.smact_benchmark",
+  "smact.benchmarking.utilities",
+  "smact.builder",
+  "smact.data_loader",
+  "smact.dopant_prediction.doper",
+  "smact.io.elementembeddings",
+  "smact.lattice",
+  "smact.lattice_parameters",
+  "smact.metallicity",
+  "smact.oxidation_states",
+  "smact.properties",
+  "smact.property_prediction",
+  "smact.property_prediction.base_predictor",
+  "smact.property_prediction.config",
+  "smact.property_prediction.convenience",
+  "smact.property_prediction.io",
+  "smact.property_prediction.registry",
+  "smact.property_prediction.roost",
+  "smact.property_prediction.roost.predictor",
+  "smact.property_prediction.roost.train",
+  "smact.property_prediction.scripts.convert_checkpoint",
+  "smact.screening",
+  "smact.structure_prediction.database",
+  "smact.structure_prediction.mutation",
+  "smact.structure_prediction.prediction",
+  "smact.structure_prediction.probability_models",
+  "smact.structure_prediction.structure",
+  "smact.utils.composition",
+  "smact.utils.crystal_space.generate_composition_with_smact",
+  "smact.utils.crystal_space.plot_embedding",
+  "smact.utils.oxidation",
+  "smact.utils.species"
+ ]
+}
