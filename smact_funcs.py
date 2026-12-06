@@ -69,10 +69,6 @@ SMACT_FUNCS = {
     "سماكت_دوبانت_بريديكتيون_دوبير_دوبير": "smact.dopant_prediction.doper.Doper",
     "سماكت_دوبانت_بريديكتيون_دوبير_دوبير_بلوت_دوبانتس": "smact.dopant_prediction.doper.Doper.plot_dopants",
     "سماكت_دوبانت_بريديكتيون_دوبير_دوبير_جلب_دوبانتس": "smact.dopant_prediction.doper.Doper.get_dopants",
-    "سماكت_ديستورتير_بويلد_سوب_لاتيك": "smact.distorter.build_sub_lattice",
-    "سماكت_ديستورتير_جلب_سج": "smact.distorter.get_sg",
-    "سماكت_ديستورتير_جلب_ينيكويفالينت_سيتيس": "smact.distorter.get_inequivalent_sites",
-    "سماكت_ديستورتير_ماك_سوبستيتوتيون": "smact.distorter.make_substitution",
     "سماكت_سبيسيس": "smact.Species",
     "سماكت_ستروكتور_بريديكتيون_بروبابيليتي_موديلس_راديوس_موديل": "smact.structure_prediction.probability_models.RadiusModel",
     "سماكت_ستروكتور_بريديكتيون_بروبابيليتي_موديلس_راديوس_موديل_سوب_بروب": "smact.structure_prediction.probability_models.RadiusModel.sub_prob",
@@ -192,7 +188,6 @@ SMACT_CONSTS = {
     "سماكت_دوبانت_بريديكتيون_دوبير_سبيسيس_م3جنيت_مب2023_GAP_كوسين_PATH": "smact.dopant_prediction.doper.SPECIES_M3GNET_MP2023_GAP_COSINE_PATH",
     "سماكت_دوبانت_بريديكتيون_دوبير_سكيبسبيسيس_كوسين_SIM_PATH": "smact.dopant_prediction.doper.SKIPSPECIES_COSINE_SIM_PATH",
     "سماكت_دوبانت_بريديكتيون_دوبير_سكيبسبيسيس_كوسين_SIM_PATH_2": "smact.dopant_prediction.doper.SKIPSSPECIES_COSINE_SIM_PATH",
-    "سماكت_ديستورتير_TYPE_تشيكينج": "smact.distorter.TYPE_CHECKING",
     "سماكت_ستروكتور_بريديكتيون_بريديكتيون_TYPE_تشيكينج": "smact.structure_prediction.prediction.TYPE_CHECKING",
     "سماكت_ستروكتور_بريديكتيون_داتاباس_HAS_MP_API": "smact.structure_prediction.database.HAS_MP_API",
     "سماكت_ستروكتور_بريديكتيون_داتاباس_TYPE_تشيكينج": "smact.structure_prediction.database.TYPE_CHECKING",
@@ -207,7 +202,7 @@ SMACT_CONSTS = {
     "سماكت_يو_يليمينتيمبيدينجس_TYPE_تشيكينج": "smact.io.elementembeddings.TYPE_CHECKING",
 }
 
-IMPORT_MODULES = ['smact', 'smact.benchmarking.pymatgen_benchmark', 'smact.benchmarking.smact_benchmark', 'smact.benchmarking.utilities', 'smact.builder', 'smact.data_loader', 'smact.distorter', 'smact.dopant_prediction.doper', 'smact.io.elementembeddings', 'smact.lattice', 'smact.lattice_parameters', 'smact.metallicity', 'smact.oxidation_states', 'smact.properties', 'smact.property_prediction', 'smact.property_prediction.base_predictor', 'smact.property_prediction.config', 'smact.property_prediction.convenience', 'smact.property_prediction.io', 'smact.property_prediction.registry', 'smact.property_prediction.roost', 'smact.property_prediction.roost.predictor', 'smact.property_prediction.roost.train', 'smact.property_prediction.scripts.convert_checkpoint', 'smact.screening', 'smact.structure_prediction.database', 'smact.structure_prediction.mutation', 'smact.structure_prediction.prediction', 'smact.structure_prediction.probability_models', 'smact.structure_prediction.structure', 'smact.utils.composition', 'smact.utils.crystal_space.generate_composition_with_smact', 'smact.utils.crystal_space.plot_embedding', 'smact.utils.oxidation', 'smact.utils.species']
+IMPORT_MODULES = ["smact", "smact.benchmarking.pymatgen_benchmark", "smact.benchmarking.smact_benchmark", "smact.benchmarking.utilities", "smact.builder", "smact.data_loader", "smact.dopant_prediction.doper", "smact.io.elementembeddings", "smact.lattice", "smact.lattice_parameters", "smact.metallicity", "smact.oxidation_states", "smact.properties", "smact.property_prediction", "smact.property_prediction.base_predictor", "smact.property_prediction.config", "smact.property_prediction.convenience", "smact.property_prediction.io", "smact.property_prediction.registry", "smact.property_prediction.roost", "smact.property_prediction.roost.predictor", "smact.property_prediction.roost.train", "smact.property_prediction.scripts.convert_checkpoint", "smact.screening", "smact.structure_prediction.database", "smact.structure_prediction.mutation", "smact.structure_prediction.prediction", "smact.structure_prediction.probability_models", "smact.structure_prediction.structure", "smact.utils.composition", "smact.utils.crystal_space.generate_composition_with_smact", "smact.utils.crystal_space.plot_embedding", "smact.utils.oxidation", "smact.utils.species"]
 IMPORT_CHECK = r"(?<![\w.])(?:smact)\."
 IMPORT_STATEMENT = "import " + ", ".join(IMPORT_MODULES)
 
