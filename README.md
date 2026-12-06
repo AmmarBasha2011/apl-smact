@@ -24,7 +24,7 @@ pip install SMACT
 
 ## الكلمات اللي بتضيفها
 
-**193 عنصراً عربياً** (الدوال: 167، الثوابت: 26).
+**188 عنصراً عربياً** (الدوال: 163، الثوابت: 25).
 
 | الكلمة | تقابل في Python | النوع |
 |---|---|---|
@@ -88,10 +88,6 @@ pip install SMACT
 | `سماكت_دوبانت_بريديكتيون_دوبير_دوبير` | `smact.dopant_prediction.doper.Doper` | دالة |
 | `سماكت_دوبانت_بريديكتيون_دوبير_دوبير_بلوت_دوبانتس` | `smact.dopant_prediction.doper.Doper.plot_dopants` | دالة |
 | `سماكت_دوبانت_بريديكتيون_دوبير_دوبير_جلب_دوبانتس` | `smact.dopant_prediction.doper.Doper.get_dopants` | دالة |
-| `سماكت_ديستورتير_بويلد_سوب_لاتيك` | `smact.distorter.build_sub_lattice` | دالة |
-| `سماكت_ديستورتير_جلب_سج` | `smact.distorter.get_sg` | دالة |
-| `سماكت_ديستورتير_جلب_ينيكويفالينت_سيتيس` | `smact.distorter.get_inequivalent_sites` | دالة |
-| `سماكت_ديستورتير_ماك_سوبستيتوتيون` | `smact.distorter.make_substitution` | دالة |
 | `سماكت_سبيسيس` | `smact.Species` | دالة |
 | `سماكت_ستروكتور_بريديكتيون_بروبابيليتي_موديلس_راديوس_موديل` | `smact.structure_prediction.probability_models.RadiusModel` | دالة |
 | `سماكت_ستروكتور_بريديكتيون_بروبابيليتي_موديلس_راديوس_موديل_سوب_بروب` | `smact.structure_prediction.probability_models.RadiusModel.sub_prob` | دالة |
@@ -208,7 +204,6 @@ pip install SMACT
 | `سماكت_دوبانت_بريديكتيون_دوبير_سبيسيس_م3جنيت_مب2023_GAP_كوسين_PATH` | `smact.dopant_prediction.doper.SPECIES_M3GNET_MP2023_GAP_COSINE_PATH` | ثابت |
 | `سماكت_دوبانت_بريديكتيون_دوبير_سكيبسبيسيس_كوسين_SIM_PATH` | `smact.dopant_prediction.doper.SKIPSPECIES_COSINE_SIM_PATH` | ثابت |
 | `سماكت_دوبانت_بريديكتيون_دوبير_سكيبسبيسيس_كوسين_SIM_PATH_2` | `smact.dopant_prediction.doper.SKIPSSPECIES_COSINE_SIM_PATH` | ثابت |
-| `سماكت_ديستورتير_TYPE_تشيكينج` | `smact.distorter.TYPE_CHECKING` | ثابت |
 | `سماكت_ستروكتور_بريديكتيون_بريديكتيون_TYPE_تشيكينج` | `smact.structure_prediction.prediction.TYPE_CHECKING` | ثابت |
 | `سماكت_ستروكتور_بريديكتيون_داتاباس_HAS_MP_API` | `smact.structure_prediction.database.HAS_MP_API` | ثابت |
 | `سماكت_ستروكتور_بريديكتيون_داتاباس_TYPE_تشيكينج` | `smact.structure_prediction.database.TYPE_CHECKING` | ثابت |
