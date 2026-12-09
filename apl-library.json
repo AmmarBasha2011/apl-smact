@@ -1,20 +1,20 @@
 {
-  "name": "smact",
-  "package": "SMACT",
-  "version": "1.0.0",
-  "title": "مكتبة smact — مكتبة smact للغة APL للغة APL",
-  "description": "مكتبة smact للغة APL. كلمات عربية للغة APL تلف حزمة smact.",
-  "entry": "smact_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "SMACT"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "smact"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-smact"
+ "name": "smact",
+ "package": "SMACT",
+ "version": "1.0.0",
+ "title": "مكتبة smact للغة APL",
+ "description": "مكتبة smact للغة APL. كلمات عربية للغة APL تلف حزمة smact.",
+ "entry": "smact_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "SMACT"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "smact"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-smact"
 }
